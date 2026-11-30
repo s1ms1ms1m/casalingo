@@ -239,3 +239,6 @@
 135029781	2026-11-28	added	copy of 2026-11-28 (-0 d old), updated 27/11/2026
 134658289	2026-11-28	added	copy of 2026-11-21 (7 d old), updated 13/11/2026, page copy said €799,000, today's card says €699,000: card used
 135169617	2026-11-29	added	copy of 2026-11-29 (-0 d old), updated 29/11/2026
+135202231	2026-11-30	added	copy of 2026-11-30 (-0 d old), updated 30/11/2026
+135197707	2026-11-30	added	copy of 2026-11-30 (0 d old), updated 30/11/2026
+135174221	2026-11-30	added	copy of 2026-11-30 (1 d old), updated 30/11/2026
