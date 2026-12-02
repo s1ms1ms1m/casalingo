@@ -242,3 +242,11 @@
 135202231	2026-11-30	added	copy of 2026-11-30 (-0 d old), updated 30/11/2026
 135197707	2026-11-30	added	copy of 2026-11-30 (0 d old), updated 30/11/2026
 135174221	2026-11-30	added	copy of 2026-11-30 (1 d old), updated 30/11/2026
+135248039	2026-12-02	added	copy of 2026-12-02 (-0 d old), updated 01/12/2026
+135247787	2026-12-02	added	copy of 2026-12-02 (-0 d old), updated 01/12/2026
+135246719	2026-12-02	added	copy of 2026-12-02 (0 d old), updated 01/12/2026
+135246043	2026-12-02	added	copy of 2026-12-02 (-0 d old), updated 01/12/2026
+135243611	2026-12-02	added	copy of 2026-12-02 (-0 d old), updated 01/12/2026
+135239121	2026-12-02	no_outdoor	no balcony, terrace or garden stated
+135222195	2026-12-02	no_outdoor	no balcony, terrace or garden stated
+135221671	2026-12-02	no_outdoor	no balcony, terrace or garden stated
