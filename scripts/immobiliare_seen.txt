@@ -255,3 +255,13 @@
 135287423	2026-12-03	added	copy of 2026-12-02 (1 d old), updated 02/12/2026
 135280723	2026-12-03	added	copy of 2026-12-03 (-0 d old), updated 02/12/2026
 135138595	2026-12-03	no_outdoor	no balcony, terrace or garden stated
+135376839	2026-12-04	added	copy of 2026-12-04 (-0 d old), updated 04/12/2026
+135367903	2026-12-04	no_outdoor	no balcony, terrace or garden stated
+135362167	2026-12-04	added	copy of 2026-12-04 (-0 d old), updated 04/12/2026
+135353661	2026-12-04	added	copy of 2026-12-04 (-0 d old), updated 04/12/2026
+135334405	2026-12-04	added	copy of 2026-12-04 (-0 d old), updated 04/12/2026
+135333399	2026-12-04	no_outdoor	no balcony, terrace or garden stated
+135332235	2026-12-04	added	copy of 2026-12-04 (-0 d old), updated 04/12/2026
+135327799	2026-12-04	added	copy of 2026-12-04 (-0 d old), updated 03/12/2026
+135220317	2026-12-04	added	copy of 2026-12-04 (-0 d old), updated 03/12/2026
+135067367	2026-12-04	added	copy of 2026-12-03 (1 d old), updated 03/12/2026
