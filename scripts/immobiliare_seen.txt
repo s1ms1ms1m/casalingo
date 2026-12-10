@@ -268,3 +268,11 @@
 135441895	2026-12-08	not_for_sale	sale type 'Immobile a reddito' (bare ownership, rented out or auction)
 135433905	2026-12-08	added	copy of 2026-12-08 (-0 d old), updated 07/12/2026
 135434283	2026-12-08	no_outdoor	no balcony, terrace or garden stated
+135492679	2026-12-10	added	copy of 2026-12-10 (-0 d old), updated 09/12/2026
+135489957	2026-12-10	added	copy of 2026-12-09 (0 d old), updated 09/12/2026
+135489125	2026-12-10	added	copy of 2026-12-09 (0 d old), updated 09/12/2026
+135489083	2026-12-10	added	copy of 2026-12-10 (-0 d old), updated 09/12/2026
+135484325	2026-12-10	no_outdoor	no balcony, terrace or garden stated
+135476855	2026-12-10	no_outdoor	no balcony, terrace or garden stated
+135457105	2026-12-10	added	copy of 2026-12-09 (1 d old), updated 08/12/2026
+135186077	2026-12-10	no_outdoor	no balcony, terrace or garden stated
