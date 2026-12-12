@@ -279,3 +279,8 @@
 135542609	2026-12-11	added	copy of 2026-12-11 (-0 d old), updated 10/12/2026
 135532831	2026-12-11	added	copy of 2026-12-10 (1 d old), updated 10/12/2026
 135298815	2026-12-11	added	copy of 2026-12-11 (-0 d old), updated 10/12/2026
+135579837	2026-12-12	added	copy of 2026-12-12 (-0 d old), updated 11/12/2026
+135579717	2026-12-12	no_outdoor	no balcony, terrace or garden stated
+135574981	2026-12-12	added	copy of 2026-12-12 (-0 d old), updated 11/12/2026
+135568609	2026-12-12	added	copy of 2026-12-12 (-0 d old), updated 11/12/2026
+135564487	2026-12-12	added	copy of 2026-12-12 (-0 d old), updated 11/12/2026
