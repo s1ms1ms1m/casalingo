@@ -285,3 +285,7 @@
 135568609	2026-12-12	added	copy of 2026-12-12 (-0 d old), updated 11/12/2026
 135564487	2026-12-12	added	copy of 2026-12-12 (-0 d old), updated 11/12/2026
 135596037	2026-12-13	not_for_sale	sale type 'Immobile a reddito | Affitto con riscatt' (bare ownership, rented out or auction)
+135657067	2026-12-15	no_outdoor	no balcony, terrace or garden stated
+135641495	2026-12-15	added	copy of 2026-12-15 (-0 d old), updated 14/12/2026
+135639201	2026-12-15	added	copy of 2026-12-15 (0 d old), updated 14/12/2026
+135637033	2026-12-15	added	copy of 2026-12-15 (-0 d old), updated 14/12/2026
