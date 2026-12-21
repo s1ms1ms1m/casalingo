@@ -304,3 +304,5 @@
 135724533	2026-12-17	added	copy of 2026-12-17 (-0 d old), updated 17/12/2026
 135774773	2026-12-18	no_outdoor	no balcony, terrace or garden stated
 135764963	2026-12-18	added	copy of 2026-12-18 (-0 d old), updated 18/12/2026
+135846525	2026-12-21	added	copy of 2026-12-21 (-0 d old), updated 21/12/2026
+135832407	2026-12-21	added	copy of 2026-12-21 (-0 d old), updated 21/12/2026
